@@ -10,7 +10,7 @@ try {
 
     // $sync->fetchMarketplaceFeed()
     $sampleFeed = [
-        ['sku' => 'CISCO-2960X-48', 'title' => 'Cisco Catalyst 2960-X 48 Port Switch', 'qty' => 14, 'price' => 425.00],
+        ['sku' => 'CISCO-2960X-48', 'title' => 'Cisco Catalyst 2960-X 48 Port Switch', 'qty' => 15, 'price' => 425.00],
         ['sku' => 'MERAKI-MR46-HW', 'title' => 'Cisco Meraki MR46 Wi-Fi 6 Access Point', 'qty' => 9,  'price' => 580.50],
     ];
 
